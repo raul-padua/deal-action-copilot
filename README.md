@@ -7,6 +7,12 @@ knowledge** (Qdrant RAG), enriches with **live web research** (Tavily), and prod
 reviews with approve / edit / reject + reason codes. Abstention ("gather information",
 "no action yet") is a first-class output.
 
+> **Portfolio project by [Raul Salles de Padua](https://www.linkedin.com/in/raulpadua)** — AI Engineering & Product Leader focused on production Agentic AI, AI agents, RAG, recommender systems, AI platforms, and measurable business impact.
+>
+> **Recruiter snapshot:** A production-oriented Agentic AI and RAG system combining LangGraph orchestration, approved-knowledge retrieval, live research, deterministic policy gates, structured validation, offline evaluation, and human-in-the-loop approval for governed GTM execution.
+>
+> **Keywords:** Agentic AI · AI agents · RAG · LangGraph · LLM evaluation · AI governance · human-in-the-loop · FastAPI · Next.js · Qdrant
+
 Companion portfolio demo: a vendor-agnostic GTM marketing-agent workflow for a
 fictional identity-assurance vendor (**Northstar**) and synthetic accounts
 (Acme Digital Bank, Contoso Marketplace, ZipRide, and others).
